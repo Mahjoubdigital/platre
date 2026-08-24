@@ -9,6 +9,9 @@
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
 body{background:#faf8f5;color:#333;line-height:1.6}
 a{text-decoration:none;color:inherit}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:90px}
+@media (max-width:768px){[id]{scroll-margin-top:130px}}
 /* HEADER */
 header{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08);position:sticky;top:0;z-index:100}
 .nav-container{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;gap:12px;flex-wrap:wrap}
@@ -103,17 +106,25 @@ footer{background:#2c2418;color:#ddd;padding:50px 20px 20px}
 .chat-widget{position:fixed;bottom:20px;right:20px;z-index:200}
 .chat-btn{background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;box-shadow:0 4px 15px rgba(0,0,0,.2);cursor:pointer;transition:transform .3s}
 .chat-btn:hover{transform:scale(1.1)}
-.chat-box{position:absolute;bottom:75px;right:0;width:320px;max-width:calc(100vw - 40px);background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);overflow:hidden;display:none;flex-direction:column}
+.chat-box{position:absolute;bottom:75px;right:0;width:330px;max-width:calc(100vw - 40px);background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);overflow:hidden;display:none;flex-direction:column}
 .chat-box.active{display:flex}
 .chat-header{background:#8b6f47;color:#fff;padding:14px 15px;display:flex;justify-content:space-between;align-items:center}
 .chat-header h4{font-size:1rem}
 .chat-header small{opacity:.9}
 .chat-close{background:none;border:none;color:#fff;font-size:1.2rem;cursor:pointer}
-.chat-body{padding:15px;background:#f4efe8;max-height:260px;overflow-y:auto}
-.msg{padding:10px 12px;border-radius:10px;font-size:.88rem;margin-bottom:8px;max-width:88%;background:#fff}
+.chat-body{padding:15px;background:#f4efe8;max-height:320px;overflow-y:auto}
+.msg{padding:10px 12px;border-radius:10px;font-size:.88rem;margin-bottom:8px;max-width:88%;background:#fff;white-space:pre-line}
+.msg.bot{max-width:100%}
 .msg.user{background:#8b6f47;color:#fff;margin-left:auto}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.chips span{background:#faf8f5;border:1px solid #e0d5c5;padding:3px 9px;border-radius:12px;font-size:.75rem;color:#8b6f47}
+.btn-group{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.chat-action{background:#faf8f5;border:1px solid #c9a876;color:#8b6f47;padding:9px 12px;border-radius:8px;font-size:.85rem;cursor:pointer;text-align:center;transition:all .2s;font-weight:600;font-family:inherit}
+.chat-action:hover{background:#8b6f47;color:#fff;border-color:#8b6f47}
+.chat-action.primary{background:#8b6f47;color:#fff;border-color:#8b6f47}
+.chat-action.primary:hover{background:#6e5736}
+.chat-action.wa{background:#25D366;color:#fff;border-color:#25D366}
+.chat-action.wa:hover{background:#1da851;border-color:#1da851}
+.chat-action.ghost{background:transparent;border:1px solid #ddd;color:#999}
+.chat-action.ghost:hover{background:#eee;color:#666;border-color:#ddd}
 .chat-input{display:flex;gap:6px;padding:10px;background:#fff;border-top:1px solid #eee}
 .chat-input input{flex:1;padding:8px 12px;border:1px solid #ddd;border-radius:20px;font-size:.9rem}
 .chat-input button{background:#8b6f47;color:#fff;border:none;border-radius:50%;width:36px;height:36px;cursor:pointer;flex-shrink:0}
@@ -412,7 +423,15 @@ contact_title:"Demandez un Devis Gratuit",contact_sub:"Contactez-nous pour obten
 lbl_addr:"Adresse",addr:"Tanger, Maroc",lbl_phone:"Téléphone",lbl_email:"Email",lbl_hours:"Horaires",hours:"Lun - Ven: 9h00 - 18h00",
 f_name:"Nom complet",f_email:"Email",f_phone:"Téléphone",f_type:"Type de produit",f_sel:"Sélectionnez un produit",o_platre:"Plâtre",o_stuc:"Stuc & Enduit",f_msg:"Message",f_send:"Envoyer la Demande",f_ok:"✅ Demande envoyée ! Nous vous contacterons bientôt.",
 foot_desc:"Votre fournisseur de confiance en plâtre et finitions au Maroc.",foot_links:"Liens Rapides",foot_contact:"Contact",
-chat_title:"Assistant Plâtre Maroc",chat_status:"En ligne - Réponse immédiate",chat_hello:"Bonjour 👋 Comment pouvons-nous vous aider aujourd'hui ?",chat_reply:"Merci pour votre message ! Un expert vous répondra immédiatement. Consultez nos variétés disponibles ou demandez un devis par WhatsApp.",chat_wa:"Demander un Devis par WhatsApp",chat_ph:"Écrivez votre message…",
+chat_title:"Assistant Plâtre Maroc",chat_status:"En ligne - Réponse immédiate",chat_reply:"Merci pour votre message ! Pour mieux vous aider, choisissez une option ci-dessous :",chat_wa:"Demander un Devis par WhatsApp",chat_ph:"Écrivez votre message…",
+bot_greeting:"Bonjour 👋 Je suis l'assistant Plâtre Maroc. Que souhaitez-vous faire ?",
+bot_btn_devis:"🛒 Demander un Devis",bot_btn_products:"🧱 Découvrir nos Produits",bot_btn_contact:"📞 Contact & Horaires",bot_btn_whatsapp:"💬 WhatsApp Direct",
+bot_btn_back:"⬅️ Retour au menu",bot_btn_back_products:"⬅️ Retour aux produits",bot_btn_home:"🏠 Menu principal",
+bot_products_intro:"Voici notre gamme complète. Cliquez sur un produit pour voir les détails :",
+bot_devis_intro:"Pour quel produit souhaitez-vous recevoir un devis gratuit ?",
+bot_devis_confirm:"Excellent choix ! Pour recevoir votre devis personnalisé pour",bot_devis_confirm2:", contactez-nous :",
+bot_detail_devis_btn:"🛒 Devis pour ce produit",bot_devis_cta:"📲 Recevoir mon devis par WhatsApp",bot_devis_form:"📝 Remplir le formulaire",
+bot_call:"📞 Appeler maintenant",bot_email:"✉️ Envoyer un email",
 copy:"© 2026 Plâtre Maroc. Tous droits réservés",app_title:"📲 Installer l'App",app_desc:"Accédez rapidement à nos produits et devis.",app_btn:"Installer",app_alert:"📲 Installation de l'app sur votre appareil…"},
 es:{nav_home:"Inicio",nav_about:"Sobre Nosotros",nav_platre:"Yeso",nav_stuc:"Estuco y Enlucido",nav_reviews:"Opiniones",nav_contact:"Contacto",cta_devis:"Pedir Presupuesto",cta_install:"📲 Instalar la App",lang_label:"Idioma",
 hero_title:"Expertos en Yeso y Enlucido",hero_sub:"Yeso, estuco y enlucido en venta en Tánger, Marruecos. Descubra nuestra amplia selección de materiales de calidad.",hero_btn1:"Pedir un Presupuesto Gratis",hero_btn2:"Ver nuestros Productos",
@@ -437,7 +456,15 @@ contact_title:"Pida un Presupuesto Gratis",contact_sub:"Contáctenos para obtene
 lbl_addr:"Dirección",addr:"Tánger, Marruecos",lbl_phone:"Teléfono",lbl_email:"Email",lbl_hours:"Horario",hours:"Lun - Vie: 9h00 - 18h00",
 f_name:"Nombre completo",f_email:"Email",f_phone:"Teléfono",f_type:"Tipo de producto",f_sel:"Seleccione un producto",o_platre:"Yeso",o_stuc:"Estuco y Enlucido",f_msg:"Mensaje",f_send:"Enviar la Solicitud",f_ok:"✅ ¡Solicitud enviada! Le contactaremos pronto.",
 foot_desc:"Su proveedor de confianza en yeso y acabados en Marruecos.",foot_links:"Enlaces Rápidos",foot_contact:"Contacto",
-chat_title:"Asistente Plâtre Maroc",chat_status:"En línea - Respuesta inmediata",chat_hello:"Hola 👋 ¿Cómo podemos ayudarle hoy?",chat_reply:"¡Gracias por su mensaje! Un experto le responderá de inmediato. Consulte nuestras variedades disponibles o pida un presupuesto por WhatsApp.",chat_wa:"Pedir un Presupuesto por WhatsApp",chat_ph:"Escriba su mensaje…",
+chat_title:"Asistente Plâtre Maroc",chat_status:"En línea - Respuesta inmediata",chat_reply:"¡Gracias por su mensaje! Para ayudarle mejor, elija una opción:",chat_wa:"Pedir un Presupuesto por WhatsApp",chat_ph:"Escriba su mensaje…",
+bot_greeting:"Hola 👋 Soy el asistente de Plâtre Maroc. ¿Qué desea hacer?",
+bot_btn_devis:"🛒 Pedir un Presupuesto",bot_btn_products:"🧱 Descubrir nuestros Productos",bot_btn_contact:"📞 Contacto y Horarios",bot_btn_whatsapp:"💬 WhatsApp Directo",
+bot_btn_back:"⬅️ Volver al menú",bot_btn_back_products:"⬅️ Volver a los productos",bot_btn_home:"🏠 Menú principal",
+bot_products_intro:"Aquí tiene nuestra gama completa. Haga clic en un producto para ver los detalles:",
+bot_devis_intro:"¿Para qué producto desea recibir un presupuesto gratuito?",
+bot_devis_confirm:"¡Excelente elección! Para recibir su presupuesto personalizado de",bot_devis_confirm2:", contáctenos:",
+bot_detail_devis_btn:"🛒 Presupuesto para este producto",bot_devis_cta:"📲 Recibir mi presupuesto por WhatsApp",bot_devis_form:"📝 Rellenar el formulario",
+bot_call:"📞 Llamar ahora",bot_email:"✉️ Enviar un email",
 copy:"© 2026 Plâtre Maroc. Todos los derechos reservados",app_title:"📲 Instalar la App",app_desc:"Acceda rápidamente a nuestros productos y presupuestos.",app_btn:"Instalar",app_alert:"📲 Instalando la app en su dispositivo…"},
 en:{nav_home:"Home",nav_about:"About Us",nav_platre:"Plaster",nav_stuc:"Stucco & Render",nav_reviews:"Reviews",nav_contact:"Contact",cta_devis:"Request a Quote",cta_install:"📲 Install the App",lang_label:"Language",
 hero_title:"Experts in Plaster & Render",hero_sub:"Plaster, stucco and render for sale in Tangier, Morocco. Discover our wide selection of quality materials.",hero_btn1:"Request a Free Quote",hero_btn2:"View our Products",
@@ -462,19 +489,30 @@ contact_title:"Request a Free Quote",contact_sub:"Contact us for a personalised 
 lbl_addr:"Address",addr:"Tangier, Morocco",lbl_phone:"Phone",lbl_email:"Email",lbl_hours:"Hours",hours:"Mon - Fri: 9am - 6pm",
 f_name:"Full name",f_email:"Email",f_phone:"Phone",f_type:"Product type",f_sel:"Select a product",o_platre:"Plaster",o_stuc:"Stucco & Render",f_msg:"Message",f_send:"Send the Request",f_ok:"✅ Request sent! We will contact you soon.",
 foot_desc:"Your trusted supplier of plaster and finishes in Morocco.",foot_links:"Quick Links",foot_contact:"Contact",
-chat_title:"Plâtre Maroc Assistant",chat_status:"Online - Instant reply",chat_hello:"Hello 👋 How can we help you today?",chat_reply:"Thank you for your message! An expert will reply immediately. Browse our available varieties or request a quote via WhatsApp.",chat_wa:"Request a Quote via WhatsApp",chat_ph:"Type your message…",
+chat_title:"Plâtre Maroc Assistant",chat_status:"Online - Instant reply",chat_reply:"Thank you for your message! To help you better, choose an option:",chat_wa:"Request a Quote via WhatsApp",chat_ph:"Type your message…",
+bot_greeting:"Hello 👋 I'm the Plâtre Maroc assistant. What would you like to do?",
+bot_btn_devis:"🛒 Request a Quote",bot_btn_products:"🧱 Browse our Products",bot_btn_contact:"📞 Contact & Hours",bot_btn_whatsapp:"💬 Direct WhatsApp",
+bot_btn_back:"⬅️ Back to menu",bot_btn_back_products:"⬅️ Back to products",bot_btn_home:"🏠 Main menu",
+bot_products_intro:"Here is our full range. Click on a product to see details:",
+bot_devis_intro:"For which product would you like a free quote?",
+bot_devis_confirm:"Excellent choice! To receive your personalised quote for",bot_devis_confirm2:", contact us:",
+bot_detail_devis_btn:"🛒 Quote for this product",bot_devis_cta:"📲 Get my quote via WhatsApp",bot_devis_form:"📝 Fill in the form",
+bot_call:"📞 Call now",bot_email:"✉️ Send an email",
 copy:"© 2026 Plâtre Maroc. All rights reserved",app_title:"📲 Install the App",app_desc:"Quick access to our products and quotes.",app_btn:"Install",app_alert:"📲 Installing the app on your device…"}
 };
 let curLang='fr';
+const PRODUCTS=['p1','p2','p3','p4','p5','p6'];
+const WA_URL='https://wa.seo-local.click';
 function setLang(l){
   curLang=l; document.documentElement.lang=l;
   document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.getAttribute('data-i18n'); if(I18N[l][k]!==undefined) el.textContent=I18N[l][k];});
   document.querySelectorAll('[data-i18n-ph]').forEach(el=>{const k=el.getAttribute('data-i18n-ph'); if(I18N[l][k]!==undefined) el.placeholder=I18N[l][k];});
-  document.getElementById('langBtn').textContent={fr:'🇫 FR',es:'🇸 ES',en:'🇬🇧 EN'}[l]+' ▾';
+  document.getElementById('langBtn').textContent={fr:'🇫🇷 FR',es:'🇪🇸 ES',en:'🇬🇧 EN'}[l]+' ▾';
   document.getElementById('langMenu').classList.remove('open');
   renderChat();
 }
 document.addEventListener('click',e=>{if(!e.target.closest('.lang'))document.getElementById('langMenu').classList.remove('open');});
+document.querySelectorAll('#navMenu a').forEach(a=>{a.addEventListener('click',()=>{document.getElementById('navMenu').classList.remove('active');});});
 
 /* ========= APP INSTALL ========= */
 let deferredPrompt=null;
@@ -483,20 +521,103 @@ function showBanner(){document.getElementById('appBanner').classList.add('show')
 function closeBanner(){document.getElementById('appBanner').classList.remove('show');}
 function installApp(){ if(deferredPrompt){deferredPrompt.prompt();} else {alert(I18N[curLang].app_alert);} closeBanner(); }
 
-/* ========= CHAT ========= */
+/* ========= CHAT ASSISTANT (interactivo) ========= */
 function toggleChat(force){ const box=document.getElementById('chatBox');
   if(force===false){box.classList.remove('active');return;}
   box.classList.toggle('active'); if(box.classList.contains('active')&&!box.dataset.init){box.dataset.init=1;renderChat();}
 }
-function addMsg(who,text){ const b=document.getElementById('chatBody'); const d=document.createElement('div'); d.className='msg '+who; d.textContent=text; b.appendChild(d); b.scrollTop=b.scrollHeight; }
-function renderChat(){ const b=document.getElementById('chatBody'); b.innerHTML='';
-  addMsg('bot',I18N[curLang].chat_hello);
-  const v=document.createElement('div'); v.className='msg bot';
-  v.innerHTML='<strong>'+I18N[curLang].varieties+'</strong><div class="chips">'+['p1n','p2n','p3n','p4n','p5n','p6n'].map(k=>'<span>'+I18N[curLang][k]+'</span>').join('')+'</div>';
-  b.appendChild(v);
+function renderChat(){ const b=document.getElementById('chatBody'); b.innerHTML=''; botMenu(); }
+function addMsg(who,text,buttons){
+  const b=document.getElementById('chatBody');
+  const d=document.createElement('div'); d.className='msg '+who;
+  if(text){ const p=document.createElement('div'); p.textContent=text; d.appendChild(p); }
+  if(buttons && buttons.length){
+    const bw=document.createElement('div'); bw.className='btn-group';
+    buttons.forEach(btn=>{
+      const el=document.createElement('button');
+      el.className='chat-action'+(btn.cls?' '+btn.cls:'');
+      el.textContent=btn.label;
+      el.onclick=()=>handleAction(btn.action,btn.data,btn.label);
+      bw.appendChild(el);
+    });
+    d.appendChild(bw);
+  }
+  b.appendChild(d); b.scrollTop=b.scrollHeight;
 }
-function sendChat(){ const inp=document.getElementById('chatText'); const t=inp.value.trim(); if(!t)return;
-  addMsg('user',t); inp.value=''; setTimeout(()=>addMsg('bot',I18N[curLang].chat_reply),500);
+function handleAction(action,data,label){
+  if(label) addMsg('user',label);
+  switch(action){
+    case 'menu': botMenu(); break;
+    case 'products': botProducts(); break;
+    case 'product-detail': botProductDetail(data); break;
+    case 'devis': botDevis(); break;
+    case 'devis-product': botDevisProduct(data); break;
+    case 'contact': botContact(); break;
+    case 'whatsapp': window.open(WA_URL,'_blank'); break;
+    case 'call': window.location.href='tel:+212670964030'; break;
+    case 'email': window.location.href='mailto:contact@platremaroc.ma'; break;
+    case 'form': toggleChat(false); document.getElementById('contact').scrollIntoView({behavior:'smooth'}); break;
+  }
+}
+function botMenu(){
+  const L=I18N[curLang];
+  addMsg('bot',L.bot_greeting,[
+    {label:L.bot_btn_devis,action:'devis'},
+    {label:L.bot_btn_products,action:'products'},
+    {label:L.bot_btn_contact,action:'contact'},
+    {label:L.bot_btn_whatsapp,action:'whatsapp',cls:'wa'}
+  ]);
+}
+function botProducts(){
+  const L=I18N[curLang];
+  const btns=PRODUCTS.map(pid=>({label:L[pid+'n'],action:'product-detail',data:pid}));
+  btns.push({label:L.bot_btn_back,action:'menu',cls:'ghost'});
+  addMsg('bot',L.bot_products_intro,btns);
+}
+function botProductDetail(pid){
+  const L=I18N[curLang];
+  const text=L[pid+'n']+'\n'+L[pid+'d']+'\n'+L.varieties+' '+L[pid+'v'];
+  addMsg('bot',text,[
+    {label:L.bot_detail_devis_btn,action:'devis-product',data:pid,cls:'primary'},
+    {label:L.bot_btn_back_products,action:'products',cls:'ghost'}
+  ]);
+}
+function botDevis(){
+  const L=I18N[curLang];
+  const btns=PRODUCTS.map(pid=>({label:L[pid+'n'],action:'devis-product',data:pid}));
+  btns.push({label:L.bot_btn_back,action:'menu',cls:'ghost'});
+  addMsg('bot',L.bot_devis_intro,btns);
+}
+function botDevisProduct(pid){
+  const L=I18N[curLang];
+  const text=L.bot_devis_confirm+' '+L[pid+'n']+L.bot_devis_confirm2;
+  addMsg('bot',text,[
+    {label:L.bot_devis_cta,action:'whatsapp',cls:'wa'},
+    {label:L.bot_devis_form,action:'form'},
+    {label:L.bot_btn_home,action:'menu',cls:'ghost'}
+  ]);
+}
+function botContact(){
+  const L=I18N[curLang];
+  const text='📍 '+L.addr+'\n📞 +212 670 964 030\n✉️ contact@platremaroc.ma\n🕐 '+L.hours;
+  addMsg('bot',text,[
+    {label:L.bot_call,action:'call'},
+    {label:L.bot_email,action:'email'},
+    {label:L.bot_btn_whatsapp,action:'whatsapp',cls:'wa'},
+    {label:L.bot_btn_back,action:'menu',cls:'ghost'}
+  ]);
+}
+function sendChat(){
+  const inp=document.getElementById('chatText'); const t=inp.value.trim(); if(!t)return;
+  addMsg('user',t); inp.value='';
+  const L=I18N[curLang];
+  setTimeout(()=>{
+    addMsg('bot',L.chat_reply,[
+      {label:L.bot_btn_devis,action:'devis'},
+      {label:L.bot_btn_products,action:'products'},
+      {label:L.bot_btn_contact,action:'contact'}
+    ]);
+  },500);
 }
 document.getElementById('chatText').addEventListener('keydown',e=>{if(e.key==='Enter')sendChat();});
 
