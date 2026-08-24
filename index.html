@@ -4,120 +4,130 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Plâtre Maroc | Plâtre, Stuc & Enduit à Tanger</title>
-<meta name="description" content="Fournisseur de plâtre, stuc et enduit de haute qualité à Tanger, Maroc. Devis gratuit et livraison rapide.">
+<meta name="description" content="Plâtre, Stuc et Enduit à vendre à Tanger, Maroc. Découvrez notre large sélection de matériaux de qualité.">
 <style>
-* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
-body { background: #faf8f5; color: #333; line-height: 1.6; }
-a { text-decoration: none; color: inherit; }
-
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
+body{background:#faf8f5;color:#333;line-height:1.6}
+a{text-decoration:none;color:inherit}
 /* HEADER */
-header { background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 100; }
-.nav-container { max-width: 1200px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; }
-.logo { font-size: 1.5rem; font-weight: bold; color: #8b6f47; }
-.logo span { color: #c9a876; }
-nav ul { display: flex; list-style: none; gap: 25px; }
-nav a { font-weight: 500; transition: color 0.3s; }
-nav a:hover { color: #c9a876; }
-.btn-devis { background: #8b6f47; color: #fff; padding: 10px 20px; border-radius: 25px; transition: background 0.3s; }
-.btn-devis:hover { background: #6e5736; }
-.lang-switch { display: flex; gap: 8px; font-size: 0.9rem; }
-.lang-switch span { cursor: pointer; padding: 3px 6px; border-radius: 3px; }
-.lang-switch span.active { background: #c9a876; color: #fff; }
-.menu-toggle { display: none; font-size: 1.5rem; cursor: pointer; background: none; border: none; }
-
+header{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08);position:sticky;top:0;z-index:100}
+.nav-container{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;gap:12px;flex-wrap:wrap}
+.logo{font-size:1.5rem;font-weight:bold;color:#8b6f47}
+.logo span{color:#c9a876}
+nav ul{display:flex;list-style:none;gap:22px}
+nav a{font-weight:500;transition:color .3s}
+nav a:hover{color:#c9a876}
+.header-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.btn-devis{background:#8b6f47;color:#fff;padding:10px 20px;border-radius:25px;transition:background .3s;display:inline-block}
+.btn-devis:hover{background:#6e5736}
+.btn-install{background:none;border:1px solid #c9a876;color:#8b6f47;padding:8px 14px;border-radius:25px;cursor:pointer;font-size:.85rem}
+.lang{position:relative}
+.lang-btn{background:none;border:1px solid #ddd;padding:7px 10px;border-radius:6px;cursor:pointer;font-size:.9rem}
+.lang-menu{position:absolute;right:0;top:115%;background:#fff;border-radius:8px;box-shadow:0 5px 20px rgba(0,0,0,.15);display:none;flex-direction:column;min-width:150px;overflow:hidden;z-index:150}
+.lang-menu.open{display:flex}
+.lang-menu small{padding:6px 14px;color:#999;border-bottom:1px solid #eee}
+.lang-menu button{padding:10px 14px;background:none;border:none;text-align:left;cursor:pointer;font-size:.9rem}
+.lang-menu button:hover{background:#f4efe8}
+.menu-toggle{display:none;font-size:1.5rem;cursor:pointer;background:none;border:none}
 /* HERO */
-.hero { position: relative; height: 85vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=1600') center/cover; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; padding: 0 20px; }
-.hero-content h1 { font-size: 3.5rem; margin-bottom: 15px; }
-.hero-content p { font-size: 1.3rem; margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto; }
-.hero-buttons { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
-.btn-primary, .btn-secondary { padding: 14px 30px; border-radius: 30px; font-weight: 600; transition: all 0.3s; display: inline-block; }
-.btn-primary { background: #c9a876; color: #fff; }
-.btn-primary:hover { background: #b8955f; transform: translateY(-2px); }
-.btn-secondary { border: 2px solid #fff; color: #fff; }
-.btn-secondary:hover { background: #fff; color: #333; }
-
+.hero{position:relative;min-height:85vh;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=1600') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:40px 20px}
+.hero-content h1{font-size:3.5rem;margin-bottom:15px}
+.hero-content p{font-size:1.3rem;margin-bottom:30px;max-width:700px;margin-left:auto;margin-right:auto}
+.hero-buttons{display:flex;gap:15px;justify-content:center;flex-wrap:wrap}
+.btn-primary,.btn-secondary{padding:14px 30px;border-radius:30px;font-weight:600;transition:all .3s;display:inline-block}
+.btn-primary{background:#c9a876;color:#fff}
+.btn-primary:hover{background:#b8955f;transform:translateY(-2px)}
+.btn-secondary{border:2px solid #fff;color:#fff}
+.btn-secondary:hover{background:#fff;color:#333}
 /* SECTIONS */
-section { padding: 80px 20px; }
-.container { max-width: 1200px; margin: auto; }
-.section-title { text-align: center; font-size: 2.5rem; color: #8b6f47; margin-bottom: 15px; }
-.section-subtitle { text-align: center; color: #666; margin-bottom: 50px; font-size: 1.1rem; }
-
+section{padding:80px 20px}
+.container{max-width:1200px;margin:auto}
+.section-title{text-align:center;font-size:2.5rem;color:#8b6f47;margin-bottom:15px}
+.section-subtitle{text-align:center;color:#666;margin-bottom:50px;font-size:1.1rem}
 /* ABOUT */
-.about { background: #fff; }
-.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
-.about-text p { margin-bottom: 15px; color: #555; }
-.features { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 25px; }
-.feature { display: flex; align-items: center; gap: 10px; color: #8b6f47; font-weight: 500; }
-.feature::before { content: "✓"; background: #c9a876; color: #fff; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; }
-.about-img { border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
-.about-img img { width: 100%; display: block; }
-
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-text p{margin-bottom:15px;color:#555}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:25px}
+.feature{display:flex;align-items:center;gap:10px;color:#8b6f47;font-weight:500}
+.feature::before{content:"✓";background:#c9a876;color:#fff;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;flex-shrink:0}
+.about-img{border-radius:10px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+.about-img img{width:100%;display:block}
 /* PRODUCTS */
-.products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
-.product-card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08); transition: transform 0.3s, box-shadow 0.3s; }
-.product-card:hover { transform: translateY(-8px); box-shadow: 0 15px 35px rgba(0,0,0,0.15); }
-.product-card img { width: 100%; height: 220px; object-fit: cover; }
-.product-info { padding: 25px; text-align: center; }
-.product-info h3 { color: #8b6f47; margin-bottom: 10px; font-size: 1.4rem; }
-.product-info p { color: #666; margin-bottom: 20px; }
-.product-info .btn-devis { display: inline-block; }
-
+.products-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+.product-card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.08);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column}
+.product-card:hover{transform:translateY(-8px);box-shadow:0 15px 35px rgba(0,0,0,.15)}
+.product-card img{width:100%;height:220px;object-fit:cover}
+.product-info{padding:25px;text-align:center;display:flex;flex-direction:column;flex:1}
+.product-info h3{color:#8b6f47;margin-bottom:10px;font-size:1.4rem}
+.product-info p{color:#666;margin-bottom:12px}
+.var-line{font-size:.85rem;color:#777;margin-bottom:18px}
+.var-line strong{color:#8b6f47}
+.product-info .btn-devis{margin-top:auto}
 /* REVIEWS */
-.reviews { background: #f4efe8; }
-.reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
-.review-card { background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
-.stars { color: #f5b301; margin-bottom: 15px; font-size: 1.2rem; }
-.review-card p { font-style: italic; color: #555; margin-bottom: 20px; }
-.reviewer { font-weight: bold; color: #8b6f47; }
-
+.reviews{background:#f4efe8}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+.review-card{background:#fff;padding:30px;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,.05)}
+.stars{color:#f5b301;margin-bottom:15px;font-size:1.2rem}
+.review-card p{font-style:italic;color:#555;margin-bottom:20px}
+.reviewer{font-weight:bold;color:#8b6f47}
 /* CONTACT */
-.contact { background: #fff; }
-.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
-.contact-info h3 { color: #8b6f47; margin-bottom: 20px; font-size: 1.5rem; }
-.info-item { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
-.info-item .icon { background: #c9a876; color: #fff; width: 45px; height: 45px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
-.contact-form { background: #faf8f5; padding: 35px; border-radius: 10px; }
-.form-group { margin-bottom: 18px; }
-.form-group label { display: block; margin-bottom: 6px; font-weight: 500; color: #555; }
-.form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem; transition: border-color 0.3s; }
-.form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: #c9a876; }
-.form-group textarea { resize: vertical; min-height: 100px; }
-.btn-submit { background: #8b6f47; color: #fff; padding: 14px 35px; border: none; border-radius: 25px; font-size: 1rem; font-weight: 600; cursor: pointer; transition: background 0.3s; width: 100%; }
-.btn-submit:hover { background: #6e5736; }
-
+.contact{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.contact-info h3{color:#8b6f47;margin-bottom:20px;font-size:1.5rem}
+.info-item{display:flex;align-items:center;gap:15px;margin-bottom:20px}
+.info-item .icon{background:#c9a876;color:#fff;width:45px;height:45px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.contact-form{background:#faf8f5;padding:35px;border-radius:10px}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;margin-bottom:6px;font-weight:500;color:#555}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:6px;font-size:1rem;transition:border-color .3s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:#c9a876}
+.form-group textarea{resize:vertical;min-height:100px}
+.btn-submit{background:#8b6f47;color:#fff;padding:14px 35px;border:none;border-radius:25px;font-size:1rem;font-weight:600;cursor:pointer;transition:background .3s;width:100%}
+.btn-submit:hover{background:#6e5736}
+#formOk{display:none;background:#e8f5e9;color:#2e7d32;padding:10px;border-radius:6px;margin-top:12px;text-align:center}
 /* FOOTER */
-footer { background: #2c2418; color: #ddd; padding: 50px 20px 20px; }
-.footer-grid { max-width: 1200px; margin: auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 30px; }
-.footer-col h4 { color: #c9a876; margin-bottom: 18px; }
-.footer-col ul { list-style: none; }
-.footer-col ul li { margin-bottom: 10px; }
-.footer-col a:hover { color: #c9a876; }
-.footer-bottom { text-align: center; padding-top: 20px; border-top: 1px solid #444; color: #999; }
-
-/* CHAT WIDGET */
-.chat-widget { position: fixed; bottom: 20px; right: 20px; z-index: 200; }
-.chat-btn { background: #25D366; color: #fff; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; box-shadow: 0 4px 15px rgba(0,0,0,0.2); cursor: pointer; transition: transform 0.3s; }
-.chat-btn:hover { transform: scale(1.1); }
-.chat-box { position: absolute; bottom: 80px; right: 0; width: 320px; background: #fff; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); overflow: hidden; display: none; }
-.chat-box.active { display: block; }
-.chat-header { background: #8b6f47; color: #fff; padding: 15px; }
-.chat-header h4 { margin-bottom: 3px; }
-.chat-header small { opacity: 0.9; }
-.chat-body { padding: 20px; background: #f4efe8; }
-.chat-body p { background: #fff; padding: 12px; border-radius: 10px; font-size: 0.9rem; }
-.chat-footer { padding: 15px; text-align: center; }
-.chat-footer a { background: #25D366; color: #fff; padding: 10px 20px; border-radius: 25px; display: inline-block; font-weight: 600; }
-
+footer{background:#2c2418;color:#ddd;padding:50px 20px 20px}
+.footer-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:30px}
+.footer-col h4{color:#c9a876;margin-bottom:18px}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:10px}
+.footer-col a:hover{color:#c9a876}
+.footer-bottom{text-align:center;padding-top:20px;border-top:1px solid #444;color:#999}
+/* APP BANNER */
+.app-banner{position:fixed;left:20px;bottom:20px;background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:16px 44px 16px 16px;display:none;align-items:center;gap:14px;z-index:190;max-width:330px}
+.app-banner.show{display:flex}
+.app-banner p{font-size:.85rem;color:#666}
+.banner-close{position:absolute;top:6px;right:10px;background:none;border:none;font-size:1.1rem;cursor:pointer;color:#999}
+/* CHAT */
+.chat-widget{position:fixed;bottom:20px;right:20px;z-index:200}
+.chat-btn{background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;box-shadow:0 4px 15px rgba(0,0,0,.2);cursor:pointer;transition:transform .3s}
+.chat-btn:hover{transform:scale(1.1)}
+.chat-box{position:absolute;bottom:75px;right:0;width:320px;max-width:calc(100vw - 40px);background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);overflow:hidden;display:none;flex-direction:column}
+.chat-box.active{display:flex}
+.chat-header{background:#8b6f47;color:#fff;padding:14px 15px;display:flex;justify-content:space-between;align-items:center}
+.chat-header h4{font-size:1rem}
+.chat-header small{opacity:.9}
+.chat-close{background:none;border:none;color:#fff;font-size:1.2rem;cursor:pointer}
+.chat-body{padding:15px;background:#f4efe8;max-height:260px;overflow-y:auto}
+.msg{padding:10px 12px;border-radius:10px;font-size:.88rem;margin-bottom:8px;max-width:88%;background:#fff}
+.msg.user{background:#8b6f47;color:#fff;margin-left:auto}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chips span{background:#faf8f5;border:1px solid #e0d5c5;padding:3px 9px;border-radius:12px;font-size:.75rem;color:#8b6f47}
+.chat-input{display:flex;gap:6px;padding:10px;background:#fff;border-top:1px solid #eee}
+.chat-input input{flex:1;padding:8px 12px;border:1px solid #ddd;border-radius:20px;font-size:.9rem}
+.chat-input button{background:#8b6f47;color:#fff;border:none;border-radius:50%;width:36px;height:36px;cursor:pointer;flex-shrink:0}
+.chat-footer{padding:12px;text-align:center;background:#fff}
+.chat-footer a{background:#25D366;color:#fff;padding:10px 18px;border-radius:25px;display:inline-block;font-weight:600;font-size:.9rem}
 /* RESPONSIVE */
-@media (max-width: 768px) {
-  nav ul { display: none; }
-  .menu-toggle { display: block; }
-  nav ul.active { display: flex; flex-direction: column; position: absolute; top: 70px; left: 0; right: 0; background: #fff; padding: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
-  .hero-content h1 { font-size: 2.2rem; }
-  .hero-content p { font-size: 1rem; }
-  .about-grid, .contact-grid, .footer-grid { grid-template-columns: 1fr; }
-  .section-title { font-size: 1.8rem; }
-  .lang-switch { display: none; }
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  nav ul{display:none}
+  nav ul.active{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#fff;padding:20px;box-shadow:0 5px 15px rgba(0,0,0,.1)}
+  .hero-content h1{font-size:2.2rem}
+  .hero-content p{font-size:1rem}
+  .about-grid,.contact-grid,.footer-grid{grid-template-columns:1fr}
+  .section-title{font-size:1.8rem}
 }
 </style>
 </head>
@@ -129,19 +139,26 @@ footer { background: #2c2418; color: #ddd; padding: 50px 20px 20px; }
     <div class="logo">Plâtre<span>Maroc</span></div>
     <nav>
       <ul id="navMenu">
-        <li><a href="#home">Accueil</a></li>
-        <li><a href="#about">À Propos</a></li>
-        <li><a href="#platre">Plâtre</a></li>
-        <li><a href="#stuc">Stuc & Enduit</a></li>
-        <li><a href="#reviews">Avis</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#home" data-i18n="nav_home">Accueil</a></li>
+        <li><a href="#about" data-i18n="nav_about">À Propos</a></li>
+        <li><a href="#platre" data-i18n="nav_platre">Plâtre</a></li>
+        <li><a href="#stuc" data-i18n="nav_stuc">Stuc & Enduit</a></li>
+        <li><a href="#reviews" data-i18n="nav_reviews">Avis</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
       </ul>
     </nav>
-    <div style="display:flex; gap:15px; align-items:center;">
-      <div class="lang-switch">
-        <span>🇪🇸</span><span class="active">🇫🇷</span><span>🇬🇧</span>
+    <div class="header-right">
+      <div class="lang">
+        <button class="lang-btn" id="langBtn" onclick="document.getElementById('langMenu').classList.toggle('open')">🇫🇷 FR ▾</button>
+        <div class="lang-menu" id="langMenu">
+          <small data-i18n="lang_label">Langue</small>
+          <button onclick="setLang('es')">🇪🇸 Español</button>
+          <button onclick="setLang('fr')">🇫🇷 Français</button>
+          <button onclick="setLang('en')">🇬🇧 English</button>
+        </div>
       </div>
-      <a href="#contact" class="btn-devis">Demander un Devis</a>
+      <button class="btn-install" onclick="showBanner()" data-i18n="cta_install">📲 Installer l'App</button>
+      <a href="https://wa.seo-local.click" class="btn-devis" data-i18n="cta_devis">Demander un Devis</a>
       <button class="menu-toggle" onclick="document.getElementById('navMenu').classList.toggle('active')">☰</button>
     </div>
   </div>
@@ -150,11 +167,11 @@ footer { background: #2c2418; color: #ddd; padding: 50px 20px 20px; }
 <!-- HERO -->
 <section class="hero" id="home">
   <div class="hero-content">
-    <h1>Experts en Plâtre & Enduit</h1>
-    <p>Plâtre, Stuc et Enduit de haute qualité à vendre à Tanger, Maroc. Découvrez notre large sélection de matériaux premium.</p>
+    <h1 data-i18n="hero_title">Experts en Plâtre & Enduit</h1>
+    <p data-i18n="hero_sub">Plâtre, Stuc et Enduit à vendre à Tanger, Maroc. Découvrez notre large sélection de matériaux de qualité.</p>
     <div class="hero-buttons">
-      <a href="#contact" class="btn-primary">Demander un Devis Gratuit</a>
-      <a href="#platre" class="btn-secondary">Voir nos Produits</a>
+      <a href="#contact" class="btn-primary" data-i18n="hero_btn1">Demander un Devis Gratuit</a>
+      <a href="#platre" class="btn-secondary" data-i18n="hero_btn2">Voir nos Produits</a>
     </div>
   </div>
 </section>
@@ -162,88 +179,94 @@ footer { background: #2c2418; color: #ddd; padding: 50px 20px 20px; }
 <!-- ABOUT -->
 <section class="about" id="about">
   <div class="container">
-    <h2 class="section-title">Fournisseur de Plâtre au Maroc</h2>
-    <p class="section-subtitle">Votre partenaire de confiance pour tous vos projets de construction et décoration</p>
+    <h2 class="section-title" data-i18n="about_title">Fournisseur de Plâtre au Maroc</h2>
+    <p class="section-subtitle" data-i18n="about_sub">Votre partenaire de confiance pour tous vos projets de construction et décoration</p>
     <div class="about-grid">
       <div class="about-text">
-        <p>Nous sommes spécialisés dans la vente et la distribution de <strong>plâtre, stuc et enduit</strong> de haute qualité à Tanger et dans toute la région du Maroc.</p>
-        <p>Que vous soyez artisan, entrepreneur, décorateur ou particulier, nous vous accompagnons dans la réalisation de vos projets avec des produits sélectionnés pour leur qualité, leur finesse et leur durabilité.</p>
+        <p data-i18n="about_p1">Nous sommes spécialisés dans la vente et la distribution de plâtre, stuc et enduit de haute qualité à Tanger et dans toute la région du Maroc.</p>
+        <p data-i18n="about_p2">Que vous soyez architecte, promoteur immobilier ou particulier, nous vous accompagnons dans la réalisation de vos projets avec des produits sélectionnés pour leur qualité et leur durabilité.</p>
         <div class="features">
-          <div class="feature">Qualité Premium</div>
-          <div class="feature">Prix Compétitifs</div>
-          <div class="feature">Livraison Rapide</div>
-          <div class="feature">Conseil Expert</div>
+          <div class="feature" data-i18n="f1">Qualité Premium</div>
+          <div class="feature" data-i18n="f2">Prix Compétitifs</div>
+          <div class="feature" data-i18n="f3">Livraison Rapide</div>
+          <div class="feature" data-i18n="f4">Conseil Expert</div>
         </div>
       </div>
       <div class="about-img">
-        <img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=800" alt="Plâtre Maroc">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800" alt="Plâtre Maroc">
       </div>
     </div>
   </div>
 </section>
 
-<!-- PLÂTRE -->
+<!-- COLLECTION PLÂTRE -->
 <section id="platre">
   <div class="container">
-    <h2 class="section-title">Notre Collection de Plâtre</h2>
-    <p class="section-subtitle">Le plâtre dans toute sa splendeur pour vos projets les plus exigeants</p>
+    <h2 class="section-title" data-i18n="col1_title">Notre Collection de Plâtre</h2>
+    <p class="section-subtitle" data-i18n="col1_sub">Le plâtre dans toute sa splendeur pour vos projets les plus exigeants</p>
     <div class="products-grid">
-      <div class="product-card">
+      <div class="product-card" id="p-blanc">
         <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" alt="Plâtre Blanc">
         <div class="product-info">
-          <h3>Plâtre Blanc</h3>
-          <p>Plâtre blanc pur, idéal pour finitions intérieures et travaux de décoration.</p>
-          <a href="#contact" class="btn-devis">Demander un Devis</a>
+          <h3 data-i18n="p1n">Plâtre Blanc</h3>
+          <p data-i18n="p1d">Plâtre blanc pur, idéal pour finitions intérieures et travaux de décoration.</p>
+          <p class="var-line"><strong data-i18n="varieties">Variétés disponibles :</strong> <span data-i18n="p1v">Blanc pur, Blanc cassé</span></p>
+          <a href="https://wa.seo-local.click" class="btn-devis" data-i18n="devis">Demander un Devis</a>
         </div>
       </div>
-      <div class="product-card">
-        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600" alt="Plâtre de Paris">
+      <div class="product-card" id="p-paris">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600" alt="Plâtre de Paris">
         <div class="product-info">
-          <h3>Plâtre de Paris</h3>
-          <p>Plâtre traditionnel de haute qualité pour moulages et travaux artisanaux.</p>
-          <a href="#contact" class="btn-devis">Demander un Devis</a>
+          <h3 data-i18n="p2n">Plâtre de Paris</h3>
+          <p data-i18n="p2d">Plâtre traditionnel de haute qualité pour moulages et travaux artisanaux.</p>
+          <p class="var-line"><strong data-i18n="varieties">Variétés disponibles :</strong> <span data-i18n="p2v">Fin, Extra-fin</span></p>
+          <a href="https://wa.seo-local.click" class="btn-devis" data-i18n="devis">Demander un Devis</a>
         </div>
       </div>
-      <div class="product-card">
-        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600" alt="Plâtre de Projection">
+      <div class="product-card" id="p-projection">
+        <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=600" alt="Plâtre de Projection">
         <div class="product-info">
-          <h3>Plâtre de Projection</h3>
-          <p>Plâtre spécialisé pour application mécanique sur murs et plafonds.</p>
-          <a href="#contact" class="btn-devis">Demander un Devis</a>
+          <h3 data-i18n="p3n">Plâtre de Projection</h3>
+          <p data-i18n="p3d">Plâtre spécialisé pour application mécanique sur murs et plafonds.</p>
+          <p class="var-line"><strong data-i18n="varieties">Variétés disponibles :</strong> <span data-i18n="p3v">Machine, Manuel</span></p>
+          <a href="https://wa.seo-local.click" class="btn-devis" data-i18n="devis">Demander un Devis</a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- STUC & ENDUIT -->
+<!-- SÉLECTION STUC & ENDUIT -->
 <section id="stuc" style="background:#f4efe8;">
   <div class="container">
-    <h2 class="section-title">Notre Sélection de Stuc & Enduit</h2>
-    <p class="section-subtitle">Découvrez notre gamme complète de finitions décoratives</p>
+    <h2 class="section-title" data-i18n="col2_title">Notre Sélection de Stuc & Enduit</h2>
+    <p class="section-subtitle" data-i18n="col2_sub">Découvrez notre gamme complète de finitions décoratives</p>
     <div class="products-grid">
-      <div class="product-card">
+      <div class="product-card" id="p-stuc">
         <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?w=600" alt="Stuc Décoratif">
         <div class="product-info">
-          <h3>Stuc Décoratif</h3>
-          <p>Finitions élégantes et raffinées pour murs et plafonds intérieurs.</p>
-          <a href="#contact" class="btn-devis">Demander un Devis</a>
+          <h3 data-i18n="p4n">Stuc Décoratif</h3>
+          <p data-i18n="p4d">Finitions élégantes et raffinées pour murs et plafonds intérieurs.</p>
+          <p class="var-line"><strong data-i18n="varieties">Variétés disponibles :</strong> <span data-i18n="p4v">Blanc, Ivoire, Perle</span></p>
+          <a href="https://wa.seo-local.click" class="btn-devis" data-i18n="devis">Demander un Devis</a>
         </div>
       </div>
-      <div class="product-card">
-        <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=600" alt="Enduit Extérieur">
+      <div class="product-card" id="p-enduit">
+        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600" alt="Enduit Extérieur">
         <div class="product-info">
-          <h3>Enduit Extérieur</h3>
-          <p>Enduit résistant aux intempéries pour façades et murs extérieurs.</p>
-          <a href="#contact" class="btn-devis">Demander un Devis</a>
+          <h3 data-i18n="p5n">Enduit Extérieur</h3>
+          <p data-i18n="p5d">Enduit résistant aux intempéries pour façades et murs extérieurs.</p>
+          <p class="var-line"><strong data-i18n="varieties">Variétés disponibles :</strong> <span data-i18n="p5v">Gris, Blanc, Beige</span></p>
+          <a href="https://wa.seo-local.click" class="btn-devis" data-i18n="devis">Demander un Devis</a>
         </div>
       </div>
-      <div class="product-card">
-        <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=600" alt="Tadelakt">
+      <div class="product-card" id="p-tadelakt">
+        <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=600" alt="Tadelakt Marocain">
         <div class="product-info">
-          <h3>Tadelakt Marocain</h3>
-          <p>Enduit traditionnel marocain imperméable, idéal pour salles de bain.</p>
-          <a href="#contact" class="btn-devis">Demander un Devis</a>
+          <h3 data-i18n="p6n">Tadelakt Marocain</h3>
+          <p data-i18n="p6d">Enduit traditionnel marocain imperméable, idéal pour salles de bain.</p>
+          <p class="var-line"><strong data-i18n="varieties">Variétés disponibles :</strong> <span data-i18n="p6v">Naturel, Coloré</span></p>
+          <a href="https://wa.seo-local.click" class="btn-devis" data-i18n="devis">Demander un Devis</a>
         </div>
       </div>
     </div>
@@ -253,23 +276,23 @@ footer { background: #2c2418; color: #ddd; padding: 50px 20px 20px; }
 <!-- REVIEWS -->
 <section class="reviews" id="reviews">
   <div class="container">
-    <h2 class="section-title">Avis de nos Clients</h2>
-    <p class="section-subtitle">L'opinion de ceux qui nous font déjà confiance</p>
+    <h2 class="section-title" data-i18n="rev_title">Avis de nos Clients</h2>
+    <p class="section-subtitle" data-i18n="rev_sub">L'opinion de ceux qui nous font déjà confiance</p>
     <div class="reviews-grid">
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <p>"Excellent plâtre blanc, très fin et facile à travailler. Livraison rapide à Tanger. Je recommande vivement !"</p>
-        <div class="reviewer">— Ahmed B., Entrepreneur</div>
+        <p data-i18n="r1">“Excellent plâtre blanc, très fin et facile à travailler. Livraison rapide à Tanger. Je recommande vivement !”</p>
+        <div class="reviewer" data-i18n="r1n">— Ahmed B., Entrepreneur</div>
       </div>
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <p>"Qualité premium pour le stuc décoratif. Mon client est ravi du résultat final. Service professionnel."</p>
-        <div class="reviewer">— Fatima Z., Décoratrice</div>
+        <p data-i18n="r2">“Qualité premium pour le stuc décoratif. Mon client est ravi du résultat final. Service professionnel.”</p>
+        <div class="reviewer" data-i18n="r2n">— Fatima Z., Décoratrice</div>
       </div>
       <div class="review-card">
         <div class="stars">★★★★★</div>
-        <p>"Prix très compétitifs et produits de première qualité. Fournisseur fiable pour tous mes chantiers."</p>
-        <div class="reviewer">— Karim M., Maçon</div>
+        <p data-i18n="r3">“Prix très compétitifs et produits de première qualité. Fournisseur fiable pour tous mes chantiers.”</p>
+        <div class="reviewer" data-i18n="r3n">— Karim M., Maçon</div>
       </div>
     </div>
   </div>
@@ -278,59 +301,31 @@ footer { background: #2c2418; color: #ddd; padding: 50px 20px 20px; }
 <!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="container">
-    <h2 class="section-title">Demandez un Devis Gratuit</h2>
-    <p class="section-subtitle">Contactez-nous pour obtenir un devis personnalisé pour votre projet</p>
+    <h2 class="section-title" data-i18n="contact_title">Demandez un Devis Gratuit</h2>
+    <p class="section-subtitle" data-i18n="contact_sub">Contactez-nous pour obtenir un devis personnalisé pour votre projet</p>
     <div class="contact-grid">
       <div class="contact-info">
-        <h3>Informations de Contact</h3>
-        <p style="margin-bottom:25px; color:#666;">Notre équipe d'experts est à votre disposition pour répondre à toutes vos questions.</p>
-        <div class="info-item">
-          <div class="icon">📍</div>
-          <div><strong>Adresse</strong><br>Tanger, Maroc</div>
-        </div>
-        <div class="info-item">
-          <div class="icon">📞</div>
-          <div><strong>Téléphone</strong><br><a href="tel:+212670964030">+212 670 964 030</a></div>
-        </div>
-        <div class="info-item">
-          <div class="icon">✉️</div>
-          <div><strong>Email</strong><br><a href="mailto:contact@platremaroc.ma">contact@platremaroc.ma</a></div>
-        </div>
-        <div class="info-item">
-          <div class="icon">🕐</div>
-          <div><strong>Horaires</strong><br>Lun - Ven: 9h00 - 18h00</div>
-        </div>
+        <h3 data-i18n="info_title">Informations de Contact</h3>
+        <p style="margin-bottom:25px;color:#666" data-i18n="info_sub">Notre équipe d'experts est à votre disposition pour répondre à toutes vos questions.</p>
+        <div class="info-item"><div class="icon">📍</div><div><strong data-i18n="lbl_addr">Adresse</strong><br><span data-i18n="addr">Tanger, Maroc</span></div></div>
+        <div class="info-item"><div class="icon">📞</div><div><strong data-i18n="lbl_phone">Téléphone</strong><br><a href="tel:+212670964030">+212 670 964 030</a></div></div>
+        <div class="info-item"><div class="icon">✉️</div><div><strong data-i18n="lbl_email">Email</strong><br><a href="mailto:contact@platremaroc.ma">contact@platremaroc.ma</a></div></div>
+        <div class="info-item"><div class="icon">🕐</div><div><strong data-i18n="lbl_hours">Horaires</strong><br><span data-i18n="hours">Lun - Ven: 9h00 - 18h00</span></div></div>
       </div>
-      <form class="contact-form">
-        <div class="form-group">
-          <label>Nom complet</label>
-          <input type="text" required>
-        </div>
-        <div class="form-group">
-          <label>Email</label>
-          <input type="email" required>
-        </div>
-        <div class="form-group">
-          <label>Téléphone</label>
-          <input type="tel">
-        </div>
-        <div class="form-group">
-          <label>Type de produit</label>
+      <form class="contact-form" id="quoteForm">
+        <div class="form-group"><label data-i18n="f_name">Nom complet</label><input type="text" required></div>
+        <div class="form-group"><label data-i18n="f_email">Email</label><input type="email" required></div>
+        <div class="form-group"><label data-i18n="f_phone">Téléphone</label><input type="tel"></div>
+        <div class="form-group"><label data-i18n="f_type">Type de produit</label>
           <select>
-            <option>Sélectionnez un produit</option>
-            <option>Plâtre Blanc</option>
-            <option>Plâtre de Paris</option>
-            <option>Plâtre de Projection</option>
-            <option>Stuc Décoratif</option>
-            <option>Enduit Extérieur</option>
-            <option>Tadelakt</option>
+            <option data-i18n="f_sel">Sélectionnez un produit</option>
+            <option data-i18n="o_platre">Plâtre</option>
+            <option data-i18n="o_stuc">Stuc & Enduit</option>
           </select>
         </div>
-        <div class="form-group">
-          <label>Message</label>
-          <textarea></textarea>
-        </div>
-        <button type="submit" class="btn-submit">Envoyer la Demande</button>
+        <div class="form-group"><label data-i18n="f_msg">Message</label><textarea></textarea></div>
+        <button type="submit" class="btn-submit" data-i18n="f_send">Envoyer la Demande</button>
+        <div id="formOk"></div>
       </form>
     </div>
   </div>
@@ -341,48 +336,176 @@ footer { background: #2c2418; color: #ddd; padding: 50px 20px 20px; }
   <div class="footer-grid">
     <div class="footer-col">
       <h4>Plâtre Maroc</h4>
-      <p>Votre fournisseur de confiance en plâtre, stuc et enduit au Maroc.</p>
+      <p data-i18n="foot_desc">Votre fournisseur de confiance en plâtre et finitions au Maroc.</p>
     </div>
     <div class="footer-col">
-      <h4>Liens Rapides</h4>
+      <h4 data-i18n="foot_links">Liens Rapides</h4>
       <ul>
-        <li><a href="#home">Accueil</a></li>
-        <li><a href="#about">À Propos</a></li>
-        <li><a href="#platre">Plâtre Blanc</a></li>
-        <li><a href="#stuc">Stuc Décoratif</a></li>
-        <li><a href="#stuc">Enduit Extérieur</a></li>
+        <li><a href="#home" data-i18n="nav_home">Accueil</a></li>
+        <li><a href="#about" data-i18n="nav_about">À Propos</a></li>
+        <li><a href="#p-blanc" data-i18n="p1n">Plâtre Blanc</a></li>
+        <li><a href="#p-paris" data-i18n="p2n">Plâtre de Paris</a></li>
+        <li><a href="#p-stuc" data-i18n="p4n">Stuc Décoratif</a></li>
+        <li><a href="#p-tadelakt" data-i18n="p6n">Tadelakt Marocain</a></li>
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Contact</h4>
+      <h4 data-i18n="foot_contact">Contact</h4>
       <ul>
-        <li>📍 Tanger, Maroc</li>
+        <li>📍 <span data-i18n="addr">Tanger, Maroc</span></li>
         <li>📞 <a href="tel:+212670964030">+212 670 964 030</a></li>
         <li>✉️ <a href="mailto:contact@platremaroc.ma">contact@platremaroc.ma</a></li>
       </ul>
     </div>
   </div>
-  <div class="footer-bottom">
-    © 2026 Plâtre Maroc. Tous droits réservés
-  </div>
+  <div class="footer-bottom" data-i18n="copy">© 2026 Plâtre Maroc. Tous droits réservés</div>
 </footer>
+
+<!-- APP BANNER -->
+<div class="app-banner" id="appBanner">
+  <div><strong data-i18n="app_title">📲 Installer l'App</strong><p data-i18n="app_desc">Accédez rapidement à nos produits et devis.</p></div>
+  <button class="btn-primary" style="padding:8px 18px;font-size:.85rem" onclick="installApp()" data-i18n="app_btn">Installer</button>
+  <button class="banner-close" onclick="closeBanner()">×</button>
+</div>
 
 <!-- CHAT WIDGET -->
 <div class="chat-widget">
   <div class="chat-box" id="chatBox">
     <div class="chat-header">
-      <h4>💬 Assistant Plâtre Maroc</h4>
-      <small>En ligne - Réponse immédiate</small>
+      <div><h4>🤖 <span data-i18n="chat_title">Assistant Plâtre Maroc</span></h4><small data-i18n="chat_status">En ligne - Réponse immédiate</small></div>
+      <button class="chat-close" onclick="toggleChat(false)">×</button>
     </div>
-    <div class="chat-body">
-      <p>Bonjour 👋 Comment pouvons-nous vous aider aujourd'hui ?</p>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="chat-input">
+      <input id="chatText" placeholder="Écrivez votre message…" data-i18n-ph="chat_ph">
+      <button onclick="sendChat()" title="Envoyer">➤</button>
+      <button onclick="renderChat()" title="Reset">🔄</button>
     </div>
-    <div class="chat-footer">
-      <a href="https://wa.seo-local.click">Demander un Devis par WhatsApp</a>
-    </div>
+    <div class="chat-footer"><a href="https://wa.seo-local.click" data-i18n="chat_wa">Demander un Devis par WhatsApp</a></div>
   </div>
-  <div class="chat-btn" onclick="document.getElementById('chatBox').classList.toggle('active')">💬</div>
+  <div class="chat-btn" onclick="toggleChat()">💬</div>
 </div>
 
+<script>
+/* ========= I18N ========= */
+const I18N = {
+fr:{nav_home:"Accueil",nav_about:"À Propos",nav_platre:"Plâtre",nav_stuc:"Stuc & Enduit",nav_reviews:"Avis",nav_contact:"Contact",cta_devis:"Demander un Devis",cta_install:"📲 Installer l'App",lang_label:"Langue",
+hero_title:"Experts en Plâtre & Enduit",hero_sub:"Plâtre, Stuc et Enduit à vendre à Tanger, Maroc. Découvrez notre large sélection de matériaux de qualité.",hero_btn1:"Demander un Devis Gratuit",hero_btn2:"Voir nos Produits",
+about_title:"Fournisseur de Plâtre au Maroc",about_sub:"Votre partenaire de confiance pour tous vos projets de construction et décoration",
+about_p1:"Nous sommes spécialisés dans la vente et la distribution de plâtre, stuc et enduit de haute qualité à Tanger et dans toute la région du Maroc.",
+about_p2:"Que vous soyez architecte, promoteur immobilier ou particulier, nous vous accompagnons dans la réalisation de vos projets avec des produits sélectionnés pour leur qualité et leur durabilité.",
+f1:"Qualité Premium",f2:"Prix Compétitifs",f3:"Livraison Rapide",f4:"Conseil Expert",
+col1_title:"Notre Collection de Plâtre",col1_sub:"Le plâtre dans toute sa splendeur pour vos projets les plus exigeants",
+col2_title:"Notre Sélection de Stuc & Enduit",col2_sub:"Découvrez notre gamme complète de finitions décoratives",
+varieties:"Variétés disponibles :",devis:"Demander un Devis",
+p1n:"Plâtre Blanc",p1d:"Plâtre blanc pur, idéal pour finitions intérieures et travaux de décoration.",p1v:"Blanc pur, Blanc cassé",
+p2n:"Plâtre de Paris",p2d:"Plâtre traditionnel de haute qualité pour moulages et travaux artisanaux.",p2v:"Fin, Extra-fin",
+p3n:"Plâtre de Projection",p3d:"Plâtre spécialisé pour application mécanique sur murs et plafonds.",p3v:"Machine, Manuel",
+p4n:"Stuc Décoratif",p4d:"Finitions élégantes et raffinées pour murs et plafonds intérieurs.",p4v:"Blanc, Ivoire, Perle",
+p5n:"Enduit Extérieur",p5d:"Enduit résistant aux intempéries pour façades et murs extérieurs.",p5v:"Gris, Blanc, Beige",
+p6n:"Tadelakt Marocain",p6d:"Enduit traditionnel marocain imperméable, idéal pour salles de bain.",p6v:"Naturel, Coloré",
+rev_title:"Avis de nos Clients",rev_sub:"L'opinion de ceux qui nous font déjà confiance",
+r1:"“Excellent plâtre blanc, très fin et facile à travailler. Livraison rapide à Tanger. Je recommande vivement !”",r1n:"— Ahmed B., Entrepreneur",
+r2:"“Qualité premium pour le stuc décoratif. Mon client est ravi du résultat final. Service professionnel.”",r2n:"— Fatima Z., Décoratrice",
+r3:"“Prix très compétitifs et produits de première qualité. Fournisseur fiable pour tous mes chantiers.”",r3n:"— Karim M., Maçon",
+contact_title:"Demandez un Devis Gratuit",contact_sub:"Contactez-nous pour obtenir un devis personnalisé pour votre projet",info_title:"Informations de Contact",info_sub:"Notre équipe d'experts est à votre disposition pour répondre à toutes vos questions.",
+lbl_addr:"Adresse",addr:"Tanger, Maroc",lbl_phone:"Téléphone",lbl_email:"Email",lbl_hours:"Horaires",hours:"Lun - Ven: 9h00 - 18h00",
+f_name:"Nom complet",f_email:"Email",f_phone:"Téléphone",f_type:"Type de produit",f_sel:"Sélectionnez un produit",o_platre:"Plâtre",o_stuc:"Stuc & Enduit",f_msg:"Message",f_send:"Envoyer la Demande",f_ok:"✅ Demande envoyée ! Nous vous contacterons bientôt.",
+foot_desc:"Votre fournisseur de confiance en plâtre et finitions au Maroc.",foot_links:"Liens Rapides",foot_contact:"Contact",
+chat_title:"Assistant Plâtre Maroc",chat_status:"En ligne - Réponse immédiate",chat_hello:"Bonjour 👋 Comment pouvons-nous vous aider aujourd'hui ?",chat_reply:"Merci pour votre message ! Un expert vous répondra immédiatement. Consultez nos variétés disponibles ou demandez un devis par WhatsApp.",chat_wa:"Demander un Devis par WhatsApp",chat_ph:"Écrivez votre message…",
+copy:"© 2026 Plâtre Maroc. Tous droits réservés",app_title:"📲 Installer l'App",app_desc:"Accédez rapidement à nos produits et devis.",app_btn:"Installer",app_alert:"📲 Installation de l'app sur votre appareil…"},
+es:{nav_home:"Inicio",nav_about:"Sobre Nosotros",nav_platre:"Yeso",nav_stuc:"Estuco y Enlucido",nav_reviews:"Opiniones",nav_contact:"Contacto",cta_devis:"Pedir Presupuesto",cta_install:"📲 Instalar la App",lang_label:"Idioma",
+hero_title:"Expertos en Yeso y Enlucido",hero_sub:"Yeso, estuco y enlucido en venta en Tánger, Marruecos. Descubra nuestra amplia selección de materiales de calidad.",hero_btn1:"Pedir un Presupuesto Gratis",hero_btn2:"Ver nuestros Productos",
+about_title:"Proveedor de Yeso en Marruecos",about_sub:"Su socio de confianza para todos sus proyectos de construcción y decoración",
+about_p1:"Estamos especializados en la venta y distribución de yeso, estuco y enlucido de alta calidad en Tánger y en toda la región de Marruecos.",
+about_p2:"Ya sea usted arquitecto, promotor inmobiliario o particular, le acompañamos en la realización de sus proyectos con productos seleccionados por su calidad y durabilidad.",
+f1:"Calidad Premium",f2:"Precios Competitivos",f3:"Entrega Rápida",f4:"Asesoría Experta",
+col1_title:"Nuestra Colección de Yeso",col1_sub:"El yeso en todo su esplendor para sus proyectos más exigentes",
+col2_title:"Nuestra Selección de Estuco y Enlucido",col2_sub:"Descubra nuestra gama completa de acabados decorativos",
+varieties:"Variedades disponibles:",devis:"Pedir un Presupuesto",
+p1n:"Yeso Blanco",p1d:"Yeso blanco puro, ideal para acabados interiores y trabajos de decoración.",p1v:"Blanco puro, Blanco roto",
+p2n:"Yeso de París",p2d:"Yeso tradicional de alta calidad para molduras y trabajos artesanales.",p2v:"Fino, Extrafino",
+p3n:"Yeso de Proyección",p3d:"Yeso especializado para aplicación mecánica en paredes y techos.",p3v:"Máquina, Manual",
+p4n:"Estuco Decorativo",p4d:"Acabados elegantes y refinados para paredes y techos interiores.",p4v:"Blanco, Marfil, Perla",
+p5n:"Enlucido Exterior",p5d:"Enlucido resistente a la intemperie para fachadas y paredes exteriores.",p5v:"Gris, Blanco, Beige",
+p6n:"Tadelakt Marroquí",p6d:"Enlucido tradicional marroquí impermeable, ideal para baños.",p6v:"Natural, Coloreado",
+rev_title:"Opiniones de nuestros Clientes",rev_sub:"La opinión de quienes ya confían en nosotros",
+r1:"“¡Excelente yeso blanco, muy fino y fácil de trabajar! Entrega rápida en Tánger. ¡Lo recomiendo totalmente!”",r1n:"— Ahmed B., Constructor",
+r2:"“Calidad premium para el estuco decorativo. Mi cliente está encantado con el resultado final. Servicio profesional.”",r2n:"— Fatima Z., Decoradora",
+r3:"“Precios muy competitivos y productos de primera calidad. Proveedor fiable para todas mis obras.”",r3n:"— Karim M., Albañil",
+contact_title:"Pida un Presupuesto Gratis",contact_sub:"Contáctenos para obtener un presupuesto personalizado para su proyecto",info_title:"Información de Contacto",info_sub:"Nuestro equipo de expertos está a su disposición para responder a todas sus preguntas.",
+lbl_addr:"Dirección",addr:"Tánger, Marruecos",lbl_phone:"Teléfono",lbl_email:"Email",lbl_hours:"Horario",hours:"Lun - Vie: 9h00 - 18h00",
+f_name:"Nombre completo",f_email:"Email",f_phone:"Teléfono",f_type:"Tipo de producto",f_sel:"Seleccione un producto",o_platre:"Yeso",o_stuc:"Estuco y Enlucido",f_msg:"Mensaje",f_send:"Enviar la Solicitud",f_ok:"✅ ¡Solicitud enviada! Le contactaremos pronto.",
+foot_desc:"Su proveedor de confianza en yeso y acabados en Marruecos.",foot_links:"Enlaces Rápidos",foot_contact:"Contacto",
+chat_title:"Asistente Plâtre Maroc",chat_status:"En línea - Respuesta inmediata",chat_hello:"Hola 👋 ¿Cómo podemos ayudarle hoy?",chat_reply:"¡Gracias por su mensaje! Un experto le responderá de inmediato. Consulte nuestras variedades disponibles o pida un presupuesto por WhatsApp.",chat_wa:"Pedir un Presupuesto por WhatsApp",chat_ph:"Escriba su mensaje…",
+copy:"© 2026 Plâtre Maroc. Todos los derechos reservados",app_title:"📲 Instalar la App",app_desc:"Acceda rápidamente a nuestros productos y presupuestos.",app_btn:"Instalar",app_alert:"📲 Instalando la app en su dispositivo…"},
+en:{nav_home:"Home",nav_about:"About Us",nav_platre:"Plaster",nav_stuc:"Stucco & Render",nav_reviews:"Reviews",nav_contact:"Contact",cta_devis:"Request a Quote",cta_install:"📲 Install the App",lang_label:"Language",
+hero_title:"Experts in Plaster & Render",hero_sub:"Plaster, stucco and render for sale in Tangier, Morocco. Discover our wide selection of quality materials.",hero_btn1:"Request a Free Quote",hero_btn2:"View our Products",
+about_title:"Plaster Supplier in Morocco",about_sub:"Your trusted partner for all your construction and decoration projects",
+about_p1:"We specialise in the sale and distribution of high-quality plaster, stucco and render in Tangier and throughout the Morocco region.",
+about_p2:"Whether you are an architect, property developer or private individual, we support you in delivering your projects with products selected for their quality and durability.",
+f1:"Premium Quality",f2:"Competitive Prices",f3:"Fast Delivery",f4:"Expert Advice",
+col1_title:"Our Plaster Collection",col1_sub:"Plaster in all its splendour for your most demanding projects",
+col2_title:"Our Stucco & Render Selection",col2_sub:"Discover our complete range of decorative finishes",
+varieties:"Available varieties:",devis:"Request a Quote",
+p1n:"White Plaster",p1d:"Pure white plaster, ideal for interior finishes and decoration work.",p1v:"Pure white, Off-white",
+p2n:"Plaster of Paris",p2d:"High-quality traditional plaster for mouldings and craft work.",p2v:"Fine, Extra-fine",
+p3n:"Projection Plaster",p3d:"Specialised plaster for machine application on walls and ceilings.",p3v:"Machine, Manual",
+p4n:"Decorative Stucco",p4d:"Elegant, refined finishes for interior walls and ceilings.",p4v:"White, Ivory, Pearl",
+p5n:"Exterior Render",p5d:"Weather-resistant render for façades and exterior walls.",p5v:"Grey, White, Beige",
+p6n:"Moroccan Tadelakt",p6d:"Traditional waterproof Moroccan render, ideal for bathrooms.",p6v:"Natural, Coloured",
+rev_title:"Customer Reviews",rev_sub:"The opinion of those who already trust us",
+r1:"“Excellent white plaster, very fine and easy to work with. Fast delivery in Tangier. Highly recommended!”",r1n:"— Ahmed B., Contractor",
+r2:"“Premium quality decorative stucco. My client is delighted with the final result. Professional service.”",r2n:"— Fatima Z., Decorator",
+r3:"“Very competitive prices and top-quality products. A reliable supplier for all my sites.”",r3n:"— Karim M., Mason",
+contact_title:"Request a Free Quote",contact_sub:"Contact us for a personalised quote for your project",info_title:"Contact Information",info_sub:"Our team of experts is at your disposal to answer all your questions.",
+lbl_addr:"Address",addr:"Tangier, Morocco",lbl_phone:"Phone",lbl_email:"Email",lbl_hours:"Hours",hours:"Mon - Fri: 9am - 6pm",
+f_name:"Full name",f_email:"Email",f_phone:"Phone",f_type:"Product type",f_sel:"Select a product",o_platre:"Plaster",o_stuc:"Stucco & Render",f_msg:"Message",f_send:"Send the Request",f_ok:"✅ Request sent! We will contact you soon.",
+foot_desc:"Your trusted supplier of plaster and finishes in Morocco.",foot_links:"Quick Links",foot_contact:"Contact",
+chat_title:"Plâtre Maroc Assistant",chat_status:"Online - Instant reply",chat_hello:"Hello 👋 How can we help you today?",chat_reply:"Thank you for your message! An expert will reply immediately. Browse our available varieties or request a quote via WhatsApp.",chat_wa:"Request a Quote via WhatsApp",chat_ph:"Type your message…",
+copy:"© 2026 Plâtre Maroc. All rights reserved",app_title:"📲 Install the App",app_desc:"Quick access to our products and quotes.",app_btn:"Install",app_alert:"📲 Installing the app on your device…"}
+};
+let curLang='fr';
+function setLang(l){
+  curLang=l; document.documentElement.lang=l;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.getAttribute('data-i18n'); if(I18N[l][k]!==undefined) el.textContent=I18N[l][k];});
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{const k=el.getAttribute('data-i18n-ph'); if(I18N[l][k]!==undefined) el.placeholder=I18N[l][k];});
+  document.getElementById('langBtn').textContent={fr:'🇫 FR',es:'🇸 ES',en:'🇬🇧 EN'}[l]+' ▾';
+  document.getElementById('langMenu').classList.remove('open');
+  renderChat();
+}
+document.addEventListener('click',e=>{if(!e.target.closest('.lang'))document.getElementById('langMenu').classList.remove('open');});
+
+/* ========= APP INSTALL ========= */
+let deferredPrompt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;showBanner();});
+function showBanner(){document.getElementById('appBanner').classList.add('show');}
+function closeBanner(){document.getElementById('appBanner').classList.remove('show');}
+function installApp(){ if(deferredPrompt){deferredPrompt.prompt();} else {alert(I18N[curLang].app_alert);} closeBanner(); }
+
+/* ========= CHAT ========= */
+function toggleChat(force){ const box=document.getElementById('chatBox');
+  if(force===false){box.classList.remove('active');return;}
+  box.classList.toggle('active'); if(box.classList.contains('active')&&!box.dataset.init){box.dataset.init=1;renderChat();}
+}
+function addMsg(who,text){ const b=document.getElementById('chatBody'); const d=document.createElement('div'); d.className='msg '+who; d.textContent=text; b.appendChild(d); b.scrollTop=b.scrollHeight; }
+function renderChat(){ const b=document.getElementById('chatBody'); b.innerHTML='';
+  addMsg('bot',I18N[curLang].chat_hello);
+  const v=document.createElement('div'); v.className='msg bot';
+  v.innerHTML='<strong>'+I18N[curLang].varieties+'</strong><div class="chips">'+['p1n','p2n','p3n','p4n','p5n','p6n'].map(k=>'<span>'+I18N[curLang][k]+'</span>').join('')+'</div>';
+  b.appendChild(v);
+}
+function sendChat(){ const inp=document.getElementById('chatText'); const t=inp.value.trim(); if(!t)return;
+  addMsg('user',t); inp.value=''; setTimeout(()=>addMsg('bot',I18N[curLang].chat_reply),500);
+}
+document.getElementById('chatText').addEventListener('keydown',e=>{if(e.key==='Enter')sendChat();});
+
+/* ========= FORM ========= */
+document.getElementById('quoteForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const ok=document.getElementById('formOk'); ok.textContent=I18N[curLang].f_ok; ok.style.display='block';
+  e.target.reset(); setTimeout(()=>ok.style.display='none',6000);
+});
+</script>
 </body>
 </html>
